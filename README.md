@@ -26,20 +26,24 @@
 
 ## ⭐ Starred repos
 <!-- STARS:START -->
-**14** public starred repositories (newest first)
+**7** starred repositories in **4** public lists
 
-- [OWASP/www-project-mcp-top-10](https://github.com/OWASP/www-project-mcp-top-10) — OWASP MCP Top10
+### 🖥️ dotfiles
+
 - [omerxx/dotfiles](https://github.com/omerxx/dotfiles) — My dotfiles synced from localhost and remote machines
-- [kodustech/awesome-agent-skills](https://github.com/kodustech/awesome-agent-skills) — Curated list of Agent Skills for AI coding agents like Claude Code, Codex and Cursor.
-- [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) — A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins
-- [anthropics/skills](https://github.com/anthropics/skills) — Public repository for Agent Skills
+
+### 🤖 AI - Skills
+
 - [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) — Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [anthropics/skills](https://github.com/anthropics/skills) — Public repository for Agent Skills
+- [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) — A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins
+- [kodustech/awesome-agent-skills](https://github.com/kodustech/awesome-agent-skills) — Curated list of Agent Skills for AI coding agents like Claude Code, Codex and Cursor.
+
+### 🔬 HOL Fortinet
+
 - [FortinetCloudCSE/fortiweb-security-foundations-201](https://github.com/FortinetCloudCSE/fortiweb-security-foundations-201)
-- [40docs/devcontainer_claude](https://github.com/40docs/devcontainer_claude)
-- [microsoft/markitdown](https://github.com/microsoft/markitdown) — Python tool for converting files and office documents to Markdown.
-- [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) — Fully autonomous AI Agents system capable of performing complex penetration testing tasks
-- [JesseCHale/HaleHound-CYD](https://github.com/JesseCHale/HaleHound-CYD) — ESP32-DIV HaleHound Edition for Cheap Yellow Display - Multi-protocol offensive security toolkit
-- [rendercv/rendercv](https://github.com/rendercv/rendercv) — Resume builder for academics and engineers
+
+### 🐍  CoreyMSchafer - Python Guru
+
 - [CoreyMSchafer/dotfiles](https://github.com/CoreyMSchafer/dotfiles) — My dotfiles and personal preferences
-- [timothywarner/az104](https://github.com/timothywarner/az104) — Exam AZ-104: Microsoft Azure Administrator Crash Course
 <!-- STARS:END -->
