@@ -27,11 +27,12 @@ QUERY='query($login: String!) {
 
 JSON=$(gh api graphql -F login="$USER_NAME" -f query="$QUERY")
 
-# Keep public lists only, and within them only public repos; drop empty lists.
+# Keep public lists only, and within them only public repos; drop empty lists; sort lists by name (ignoring leading emoji).
 LISTS=$(jq -c '[.data.user.lists.nodes[]
   | select(.isPrivate | not)
   | {name, items: [.items.nodes[] | select(.isPrivate == false)]}
-  | select(.items | length > 0)]' <<<"$JSON")
+  | select(.items | length > 0)]
+  | sort_by(.name | sub("^[^A-Za-z0-9]+"; "") | ascii_downcase)' <<<"$JSON")
 
 NLISTS=$(jq 'length' <<<"$LISTS")
 COUNT=$(jq '[.[].items[]] | length' <<<"$LISTS")
