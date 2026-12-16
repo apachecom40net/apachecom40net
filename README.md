@@ -26,7 +26,7 @@
 
 ## ⭐ Starred repos
 <!-- STARS:START -->
-**7** starred repositories in **4** public lists
+**9** starred repositories in **5** public lists
 
 ### 🤖 AI - Skills
 
@@ -34,6 +34,11 @@
 - [anthropics/skills](https://github.com/anthropics/skills) — Public repository for Agent Skills
 - [hesreallyhim/awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) — A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins
 - [kodustech/awesome-agent-skills](https://github.com/kodustech/awesome-agent-skills) — Curated list of Agent Skills for AI coding agents like Claude Code, Codex and Cursor.
+
+### 📗 ai-advanced-learning
+
+- [frankc/Keras-Tutorials](https://github.com/frankc/Keras-Tutorials) — Simple tutorials using Keras Framework
+- [frankc/ai-edge-student](https://github.com/frankc/ai-edge-student)
 
 ### 🐍  CoreyMSchafer - Python Guru
 
