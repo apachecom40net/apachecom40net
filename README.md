@@ -26,7 +26,7 @@
 
 ## ⭐ Starred repos
 <!-- STARS:START -->
-**15** public starred repositories (newest first)
+**14** public starred repositories (newest first)
 
 - [OWASP/www-project-mcp-top-10](https://github.com/OWASP/www-project-mcp-top-10) — OWASP MCP Top10
 - [omerxx/dotfiles](https://github.com/omerxx/dotfiles) — My dotfiles synced from localhost and remote machines
@@ -38,7 +38,6 @@
 - [40docs/devcontainer_claude](https://github.com/40docs/devcontainer_claude)
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) — Python tool for converting files and office documents to Markdown.
 - [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) — Fully autonomous AI Agents system capable of performing complex penetration testing tasks
-- [Cloud-Solutions-Architects/mcp-tool-poisoning](https://github.com/Cloud-Solutions-Architects/mcp-tool-poisoning)
 - [JesseCHale/HaleHound-CYD](https://github.com/JesseCHale/HaleHound-CYD) — ESP32-DIV HaleHound Edition for Cheap Yellow Display - Multi-protocol offensive security toolkit
 - [rendercv/rendercv](https://github.com/rendercv/rendercv) — Resume builder for academics and engineers
 - [CoreyMSchafer/dotfiles](https://github.com/CoreyMSchafer/dotfiles) — My dotfiles and personal preferences
